@@ -2,6 +2,13 @@
 
 可嵌入辞书工作台的 **星穹图书馆**：蓝金尖顶、哥特彩窗、三层书厅与开放回廊。当前版本用指定的摄像头轨迹参观建筑，支持暂停、拖动看四周、拖动进度、建筑剖视和昼夜切换。
 
+## 选择场景
+
+| 场景 | 从哪里看 | 如何接入 |
+| --- | --- | --- |
+| 星穹图书馆 | [全屏示例](examples/full-page/) 或 [嵌入示例](examples/library.html) | 默认分支包含 [组件源码](components/astral-library/) 和 [接入文档](docs/integration.md) |
+| 栖山书院 | [园林全景](https://github.com/xiangshui001/tisu/blob/a40a276652e9c4fd96f140e08a39c72dc1d49142/docs/images/shanshui-overview.jpg) 与 [交互示例源码](https://github.com/xiangshui001/tisu/blob/a40a276652e9c4fd96f140e08a39c72dc1d49142/examples/shanshui/index.html) | 使用 [PR #2](https://github.com/xiangshui001/tisu/pull/2) 的[独立版本](https://github.com/xiangshui001/tisu/tree/a40a276652e9c4fd96f140e08a39c72dc1d49142)，启动本地服务后打开 `/examples/shanshui/` |
+
 ## 运行示例
 
 ```bash
